@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/ConcertsManager.Api/ConcertsManager.Api.csproj" />
+    <Project Path="src/ConcertsManager.Application/ConcertsManager.Application.csproj" />
+    <Project Path="src/ConcertsManager.Domain/ConcertsManager.Domain.csproj" />
+    <Project Path="src/ConcertsManager.Infrastructure/ConcertsManager.Infrastructure.csproj" />
+  </Folder>
+</Solution>

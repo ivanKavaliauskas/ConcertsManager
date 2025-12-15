@@ -1,0 +1,6 @@
+@ConcertsManager.Api_HostAddress = http://localhost:5169
+
+GET {{ConcertsManager.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
